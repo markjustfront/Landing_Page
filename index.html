@@ -1,133 +1,253 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Marc Ayllón Jaime | Emerging Tech Enthusiast</title>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Marc Ayllón Jaime · Web developer</title>
+    <meta name="description" content="Marc Ayllón Jaime — web developer (DAW) and systems enthusiast from Catalonia. CV, experience, education and selected projects. English, Spanish and Catalan.">
+    <meta name="author" content="Marc Ayllón Jaime">
+    <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
+    <meta name="color-scheme" content="light dark">
+    <link rel="canonical" href="https://markjustfront.github.io/Landing_Page/">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Marc Ayllón Jaime">
+    <meta property="og:title" content="Marc Ayllón Jaime · Web developer">
+    <meta property="og:description" content="Web developer (DAW) and systems enthusiast from Catalonia. CV, experience, education and selected projects.">
+    <meta property="og:url" content="https://markjustfront.github.io/Landing_Page/">
+    <meta property="og:image" content="https://markjustfront.github.io/Landing_Page/img/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Marc Ayllón Jaime — web developer">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="ca_ES">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Marc Ayllón Jaime · Web developer">
+    <meta name="twitter:description" content="Web developer (DAW) and systems enthusiast from Catalonia. CV, experience, education and selected projects.">
+    <meta name="twitter:image" content="https://markjustfront.github.io/Landing_Page/img/og.png">
+    <link rel="preload" href="fonts/jost-variable.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-</head>
-<body>
-    <header>
-        <div class="container">
-            <h1 class="fade-in">Marc Ayllón Jaime</h1>
-            <p class="fade-in">Emerging Technologies | Network & Systems Enthusiast</p>
-            <div class="social-links fade-in">
-                <a href="https://www.linkedin.com/in/marcayllonjaime/" target="_blank" class="social-btn">
-                    <i class="fab fa-linkedin"></i> LinkedIn
-                </a>
-                <a href="https://github.com/your-github-username" target="_blank" class="social-btn">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
-            </div>
-        </div>
+    <script>
+      /* Pick the language before first paint: ?lang= wins, then the saved choice, else English. */
+      (function () {
+        try {
+          var html = document.documentElement;
+          html.classList.add("js");
+          var q = /(?:\?|&)lang=(en|es|ca)(?:&|$)/.exec(location.search);
+          var saved = null;
+          try { saved = localStorage.getItem("marc-cv-lang"); } catch (e) {}
+          var lang = q ? q[1] : (saved === "es" || saved === "ca" || saved === "en" ? saved : "en");
+          html.setAttribute("lang", lang);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#content"><span data-i18n><span lang="en">Skip to content</span><span lang="es">Saltar al contenido</span><span lang="ca">Salta al contingut</span></span></a>
+
+    <header class="top">
+      <nav class="lang" aria-label="Language" data-aria-en="Language" data-aria-es="Idioma" data-aria-ca="Idioma">
+        <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+        <span class="sep" aria-hidden="true">·</span>
+        <button type="button" data-lang="es" aria-pressed="false" lang="es">ES</button>
+        <span class="sep" aria-hidden="true">·</span>
+        <button type="button" data-lang="ca" aria-pressed="false" lang="ca">CA</button>
+      </nav>
     </header>
 
-    <section class="about">
-        <div class="container">
-            <h2 class="slide-in">About Me</h2>
-            <p class="fade-in">
-                I am an eager learner with a passion for exploring new subjects and experiences. My professional journey spans IT, construction, and volunteer work, equipping me with a broad skill set and adaptability. I thrive on challenges and am always seeking opportunities to expand my knowledge and capabilities.
-            </p>
-        </div>
-    </section>
+    <main id="content" class="page">
+      <section class="hero" aria-labelledby="name">
+        <p class="kicker"><span data-i18n><span lang="en">Curriculum vitae</span><span lang="es">Curriculum vitae</span><span lang="ca">Currículum vitae</span></span></p>
+        <h1 id="name">Marc Ayllón Jaime</h1>
+        <hr class="rule">
+        <p class="tagline"><span data-i18n><span lang="en">Web developer · Systems and networks</span><span lang="es">Desarrollador web · Sistemas y redes</span><span lang="ca">Desenvolupador web · Sistemes i xarxes</span></span></p>
+        <p class="status"><span data-i18n><span lang="en">Higher vocational degree in Web Application Development (DAW), completed · Catalonia, Spain</span><span lang="es">Ciclo superior en Desarrollo de Aplicaciones Web (DAW), finalizado · Cataluña, España</span><span lang="ca">Cicle superior en Desenvolupament d’Aplicacions Web (DAW), finalitzat · Catalunya, Espanya</span></span></p>
+        <p class="hero-links">
+          <a class="btn" href="https://github.com/markjustfront" target="_blank" rel="noopener" aria-label="Marc on GitHub" data-aria-en="Marc on GitHub" data-aria-es="Marc en GitHub" data-aria-ca="Marc a GitHub"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub</span></a>
+          <a class="btn" href="https://www.linkedin.com/in/marcayllonjaime/" target="_blank" rel="noopener" aria-label="Marc on LinkedIn" data-aria-en="Marc on LinkedIn" data-aria-es="Marc en LinkedIn" data-aria-ca="Marc a LinkedIn"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 10.4V16.4M8 7.7V7.8M11.5 16.4V10.4M11.5 12.8C11.5 11.3 12.6 10.3 13.9 10.3C15.3 10.3 16.1 11.2 16.1 12.9V16.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>LinkedIn</span></a>
+        </p>
+      </section>
 
-    <section class="experience">
-        <div class="container">
-            <h2 class="slide-in">Experience</h2>
-            <div class="job fade-in">
-                <h3>ERASMUS Mobility Internship | Miha Borec.s.p</h3>
-                <p><em>Jun 2024 - Jul 2024 | Maribor, Slovenia</em></p>
-                <p>Developed and corrected websites using WordPress, enhancing user experience and performance through coding and troubleshooting.</p>
-            </div>
-            <div class="job fade-in">
-                <h3>IT Technician | Magda Prats Informàtica SL</h3>
-                <p><em>Jun 2023 - Sep 2023 | Torroella, Spain</em></p>
-                <p>Provided technical support, assembled PCs, diagnosed systems, and repaired hardware/software issues.</p>
-            </div>
-            <div class="job fade-in">
-                <h3>Drywall Installer | Tabiplac Aïllaments S.L.</h3>
-                <p><em>May 2021 - Aug 2021 | Torroella de Montgrí, Spain</em></p>
-                <p>Contributed to project completion with precision and teamwork in a dynamic environment.</p>
-            </div>
+      <section class="section" id="about" aria-labelledby="h-about">
+        <h2 id="h-about"><span data-i18n><span lang="en">About</span><span lang="es">Sobre mí</span><span lang="ca">Sobre mi</span></span></h2>
+        <div class="prose">
+          <p class="reveal"><span data-i18n><span lang="en">I’m a web developer and systems enthusiast from Catalonia. I have completed a higher vocational degree in Web Application Development (DAW), and I build and run real projects: websites for a classic-car club, an animation artist and a pizzeria, and ARKHA POS, a point-of-sale system for restaurants.</span><span lang="es">Soy desarrollador web y apasionado de los sistemas, de Cataluña. He terminado el ciclo superior de Desarrollo de Aplicaciones Web (DAW) y construyo y mantengo proyectos reales: sitios web para un club de coches clásicos, una artista de animación y una pizzería, y ARKHA POS, un TPV para restaurantes.</span><span lang="ca">Sóc desenvolupador web i apassionat dels sistemes, de Catalunya. He acabat el cicle superior de Desenvolupament d’Aplicacions Web (DAW) i construeixo i mantinc projectes reals: llocs web per a un club de cotxes clàssics, una artista d’animació i una pizzeria, i ARKHA POS, un TPV per a restaurants.</span></span></p>
+          <p class="reveal"><span data-i18n><span lang="en">I’m comfortable on both sides of IT: writing code and keeping it running. I self-host my own services on a NAS and Linux servers, automate my home with Home Assistant, and in my day job I support clients on an ERP and manage warranty claims. Under my own brand, Ayllon Works, I also explore 3D design and engineering.</span><span lang="es">Me muevo bien en las dos caras de la informática: escribir código y mantenerlo en marcha. Autoalojo mis propios servicios en un NAS y servidores Linux, automatizo mi casa con Home Assistant y, en mi trabajo, doy soporte a clientes en un ERP y gestiono garantías. Con mi propia marca, Ayllon Works, también exploro el diseño 3D y la ingeniería.</span><span lang="ca">Em moc bé en les dues cares de la informàtica: escriure codi i mantenir-lo en marxa. Autoallotjo els meus propis serveis en un NAS i servidors Linux, automatitzo casa meva amb Home Assistant i, a la feina, dono suport a clients en un ERP i gestiono garanties. Amb la meva pròpia marca, Ayllon Works, també exploro el disseny 3D i l’enginyeria.</span></span></p>
         </div>
-    </section>
+      </section>
 
-    <section class="education">
-        <div class="container">
-            <h2 class="slide-in">Education</h2>
-            <div class="edu fade-in">
-                <h3>Web Application Development | Institut Cendrassos</h3>
-                <p><em>Sep 2023 - Present</em></p>
-                <p>Currently mastering programming languages (Java), database management, and markup languages.</p>
-            </div>
-            <div class="edu fade-in">
-                <h3>Microcomputer Systems and Networks | Institut Cendrassos</h3>
-                <p><em>Sep 2021 - May 2023</em></p>
-                <p>Gained expertise in PC assembly, network operations, and system administration.</p>
-            </div>
+      <section class="section section-wide" id="experience" aria-labelledby="h-exp">
+        <h2 id="h-exp"><span data-i18n><span lang="en">Experience</span><span lang="es">Experiencia</span><span lang="ca">Experiència</span></span></h2>
+        <div class="entries">
+        <article class="entry reveal">
+          <header class="entry-head">
+            <h3><span data-i18n><span lang="en">Technician</span><span lang="es">Técnico</span><span lang="ca">Tècnic</span></span></h3>
+            <p class="entry-meta"><span data-i18n><span lang="en">Sep 2026 – Present</span><span lang="es">sept. 2026 – actualidad</span><span lang="ca">set. 2026 – actualitat</span></span></p>
+          </header>
+          <p class="entry-org"><span data-i18n><span lang="en">CESI · Electronics shop (sales and repairs) · Torroella de Montgrí, Spain</span><span lang="es">CESI · Tienda de electrónica (venta y reparación) · Torroella de Montgrí, España</span><span lang="ca">CESI · Botiga d’electrònica (venda i reparació) · Torroella de Montgrí, Espanya</span></span></p>
+          <ul class="entry-list"><li><span data-i18n><span lang="en">Onboard clients onto the GeniusX ERP and provide ongoing support through support tickets.</span><span lang="es">Incorporo a los clientes al ERP GeniusX y les doy soporte continuo mediante tickets.</span><span lang="ca">Incorporo els clients a l’ERP GeniusX i els dono suport continu mitjançant tiquets.</span></span></li><li><span data-i18n><span lang="en">Track GeniusX feature requests and support tickets until they are resolved.</span><span lang="es">Hago el seguimiento de las peticiones de mejora y los tickets de soporte de GeniusX.</span><span lang="ca">Faig el seguiment de les peticions de millora i dels tiquets de suport de GeniusX.</span></span></li><li><span data-i18n><span lang="en">Handle warranty claims (RMA) with suppliers for products clients bought from the shop.</span><span lang="es">Gestiono las garantías (RMA) con los proveedores de los productos que los clientes compran en la tienda.</span><span lang="ca">Gestiono les garanties (RMA) amb els proveïdors dels productes que els clients compren a la botiga.</span></span></li></ul>
+        </article>
+        <article class="entry reveal">
+          <header class="entry-head">
+            <h3><span data-i18n><span lang="en">ERASMUS Mobility Internship</span><span lang="es">Prácticas Erasmus</span><span lang="ca">Pràctiques Erasmus</span></span></h3>
+            <p class="entry-meta"><span data-i18n><span lang="en">Jun – Jul 2024</span><span lang="es">Jun – jul 2024</span><span lang="ca">Juny – juliol 2024</span></span></p>
+          </header>
+          <p class="entry-org"><span data-i18n><span lang="en">Miha Borec s.p. · Maribor, Slovenia</span><span lang="es">Miha Borec s.p. · Maribor, Eslovenia</span><span lang="ca">Miha Borec s.p. · Maribor, Eslovènia</span></span></p>
+          <ul class="entry-list"><li><span data-i18n><span lang="en">Developed and corrected websites with WordPress, improving user experience and performance through coding and troubleshooting.</span><span lang="es">Desarrollé y corregí sitios web con WordPress, mejorando la experiencia de usuario y el rendimiento mediante código y resolución de problemas.</span><span lang="ca">Vaig desenvolupar i corregir llocs web amb WordPress, millorant l’experiència d’usuari i el rendiment mitjançant codi i resolució de problemes.</span></span></li></ul>
+        </article>
+        <article class="entry reveal">
+          <header class="entry-head">
+            <h3><span data-i18n><span lang="en">IT Technician</span><span lang="es">Técnico informático</span><span lang="ca">Tècnic informàtic</span></span></h3>
+            <p class="entry-meta"><span data-i18n><span lang="en">Jun – Sep 2023</span><span lang="es">Jun – sep 2023</span><span lang="ca">Juny – set. 2023</span></span></p>
+          </header>
+          <p class="entry-org"><span data-i18n><span lang="en">Magda Prats Informàtica SL · Torroella de Montgrí, Spain</span><span lang="es">Magda Prats Informàtica SL · Torroella de Montgrí, España</span><span lang="ca">Magda Prats Informàtica SL · Torroella de Montgrí, Espanya</span></span></p>
+          <ul class="entry-list"><li><span data-i18n><span lang="en">Provided technical support, assembled PCs, diagnosed systems and repaired hardware and software issues.</span><span lang="es">Di soporte técnico, monté ordenadores, diagnostiqué sistemas y reparé averías de hardware y software.</span><span lang="ca">Vaig fer suport tècnic, muntar ordinadors, diagnosticar sistemes i reparar avaries de maquinari i programari.</span></span></li></ul>
+        </article>
+        <article class="entry reveal">
+          <header class="entry-head">
+            <h3><span data-i18n><span lang="en">Drywall Installer</span><span lang="es">Instalador de pladur</span><span lang="ca">Instal·lador de pladur</span></span></h3>
+            <p class="entry-meta"><span data-i18n><span lang="en">May – Aug 2021</span><span lang="es">May – ago 2021</span><span lang="ca">Maig – ag. 2021</span></span></p>
+          </header>
+          <p class="entry-org"><span data-i18n><span lang="en">Tabiplac Aïllaments S.L. · Torroella de Montgrí, Spain</span><span lang="es">Tabiplac Aïllaments S.L. · Torroella de Montgrí, España</span><span lang="ca">Tabiplac Aïllaments S.L. · Torroella de Montgrí, Espanya</span></span></p>
+          <ul class="entry-list"><li><span data-i18n><span lang="en">Contributed to project completion with precision and teamwork in a dynamic environment.</span><span lang="es">Contribuí a la finalización de las obras con precisión y trabajo en equipo en un entorno dinámico.</span><span lang="ca">Vaig contribuir a la finalització de les obres amb precisió i treball en equip en un entorn dinàmic.</span></span></li></ul>
+        </article>
         </div>
-    </section>
+      </section>
 
-    <section class="projects">
-        <div class="container">
-            <h2 class="slide-in">GitHub Projects</h2>
-            <div class="project-grid">
-                <div class="project-card fade-in">
-                    <h3>Project 1</h3>
-                    <p>A cool project I built with Java and WordPress.</p>
-                    <a href="https://github.com/your-github-username/project1" target="_blank" class="project-link">View on GitHub</a>
-                </div>
-                <div class="project-card fade-in">
-                    <h3>Project 2</h3>
-                    <p>An e-commerce site for refurbished tech.</p>
-                    <a href="https://github.com/your-github-username/project2" target="_blank" class="project-link">View on GitHub</a>
-                </div>
-                <div class="project-card fade-in">
-                    <h3>Project 3</h3>
-                    <p>A network diagnostics tool.</p>
-                    <a href="https://github.com/your-github-username/project3" target="_blank" class="project-link">View on GitHub</a>
-                </div>
-            </div>
+      <section class="section section-wide" id="education" aria-labelledby="h-edu">
+        <h2 id="h-edu"><span data-i18n><span lang="en">Education</span><span lang="es">Formación</span><span lang="ca">Formació</span></span></h2>
+        <div class="entries">
+        <article class="entry reveal">
+          <header class="entry-head">
+            <h3><span data-i18n><span lang="en">Web Application Development (DAW)</span><span lang="es">Desarrollo de Aplicaciones Web (DAW)</span><span lang="ca">Desenvolupament d’Aplicacions Web (DAW)</span></span></h3>
+            <p class="entry-meta"><span data-i18n><span lang="en">Sep 2023 – May 2025</span><span lang="es">sept. 2023 – mayo 2025</span><span lang="ca">set. 2023 – maig 2025</span></span> · <strong><span data-i18n><span lang="en">Completed</span><span lang="es">Finalizado</span><span lang="ca">Finalitzat</span></span></strong></p>
+          </header>
+          <p class="entry-org">Institut Cendrassos</p>
+          <ul class="entry-list"><li><span data-i18n><span lang="en">Higher vocational training in web development: Java, PHP and JavaScript, databases and markup languages, with team projects built in PHP and Vue.</span><span lang="es">Formación profesional de grado superior en desarrollo web: Java, PHP y JavaScript, bases de datos y lenguajes de marcas, con proyectos en equipo en PHP y Vue.</span><span lang="ca">Formació professional de grau superior en desenvolupament web: Java, PHP i JavaScript, bases de dades i llenguatges de marques, amb projectes en equip en PHP i Vue.</span></span></li></ul>
+        </article>
+        <article class="entry reveal">
+          <header class="entry-head">
+            <h3><span data-i18n><span lang="en">Microcomputer Systems and Networks</span><span lang="es">Sistemas Microinformáticos y Redes</span><span lang="ca">Sistemes Microinformàtics i Xarxes</span></span></h3>
+            <p class="entry-meta"><span data-i18n><span lang="en">Sep 2021 – May 2023</span><span lang="es">Sep 2021 – may 2023</span><span lang="ca">Set. 2021 – maig 2023</span></span></p>
+          </header>
+          <p class="entry-org">Institut Cendrassos</p>
+          <ul class="entry-list"><li><span data-i18n><span lang="en">PC assembly, network operations and system administration.</span><span lang="es">Montaje de equipos, operación de redes y administración de sistemas.</span><span lang="ca">Muntatge d’equips, operació de xarxes i administració de sistemes.</span></span></li></ul>
+        </article>
         </div>
-    </section>
+      </section>
 
-    <section class="skills">
-        <div class="container">
-            <h2 class="slide-in">Skills</h2>
-            <ul class="skill-list">
-                <li class="fade-in">WordPress Design</li>
-                <li class="fade-in">Quality Control</li>
-                <li class="fade-in">Technical Support</li>
-                <li class="fade-in">System Diagnostics & Repair</li>
-                <li class="fade-in">Attention to Detail</li>
-                <li class="fade-in">Java (Learning)</li>
-            </ul>
+      <section class="section section-projects" id="projects" aria-labelledby="h-proj">
+        <h2 id="h-proj"><span data-i18n><span lang="en">Selected projects</span><span lang="es">Proyectos destacados</span><span lang="ca">Projectes destacats</span></span></h2>
+        <ol class="projects">
+        <li class="card reveal">
+          <span class="card-num" aria-hidden="true">01</span>
+          <h3><a href="https://maraguilarserrats-magu.es/" target="_blank" rel="noopener">MAGU</a></h3>
+          <p class="card-tagline"><span data-i18n><span lang="en">Art portfolio · Website</span><span lang="es">Portfolio artístico · Sitio web</span><span lang="ca">Portfolio artístic · Lloc web</span></span></p>
+          <p class="card-desc"><span data-i18n><span lang="en">Landing page and art gallery showing an animation artist’s previous and current work. Bilingual, with a cookie-consent banner and consent-based analytics.</span><span lang="es">Página de presentación y galería de arte con el trabajo anterior y actual de una artista de animación. Bilingüe, con aviso de cookies y analítica solo con consentimiento.</span><span lang="ca">Pàgina de presentació i galeria d’art amb el treball anterior i actual d’una artista d’animació. Bilingüe, amb avís de galetes i analítica només amb consentiment.</span></span></p>
+          <ul class="card-chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>i18n</li></ul>
+          <div class="card-actions"><a class="card-btn" href="https://maraguilarserrats-magu.es/" target="_blank" rel="noopener"><span data-i18n><span lang="en">Visit site</span><span lang="es">Ver sitio</span><span lang="ca">Veure el web</span></span> <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17L17 7M9 7H17V15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="card-host">maraguilarserrats-magu.es</span></div>
+        </li>
+        <li class="card reveal">
+          <span class="card-num" aria-hidden="true">02</span>
+          <h3><a href="https://acclassicsmontgri.es/" target="_blank" rel="noopener">AC Classics Montgrí</a></h3>
+          <p class="card-tagline"><span data-i18n><span lang="en">Classic-car club · Website</span><span lang="es">Club de coches clásicos · Sitio web</span><span lang="ca">Club de cotxes clàssics · Lloc web</span></span></p>
+          <p class="card-desc"><span data-i18n><span lang="en">Website for a classic-car association: club information, members’ cars, events and the club magazine. In Catalan, with weekly content updates.</span><span lang="es">Sitio web de una asociación de coches clásicos: información del club, coches de los socios, eventos y la revista del club. En catalán, con contenido actualizado cada semana.</span><span lang="ca">Lloc web d’una associació de cotxes clàssics: informació del club, cotxes dels socis, esdeveniments i la revista del club. En català, amb contingut actualitzat cada setmana.</span></span></p>
+          <ul class="card-chips"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+          <div class="card-actions"><a class="card-btn" href="https://acclassicsmontgri.es/" target="_blank" rel="noopener"><span data-i18n><span lang="en">Visit site</span><span lang="es">Ver sitio</span><span lang="ca">Veure el web</span></span> <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17L17 7M9 7H17V15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="card-host">acclassicsmontgri.es</span></div>
+        </li>
+        <li class="card reveal">
+          <span class="card-num" aria-hidden="true">03</span>
+          <h3><a href="https://arkha.eu" target="_blank" rel="noopener">ARKHA POS</a></h3>
+          <p class="card-tagline"><span data-i18n><span lang="en">Restaurant point of sale</span><span lang="es">TPV para restaurantes</span><span lang="ca">TPV per a restaurants</span></span></p>
+          <p class="card-desc"><span data-i18n><span lang="en">A restaurant POS I design and build: floor plan, orders, kitchen and bar displays, QR menu and online booking, in Spanish, Catalan and English. VERI*FACTU invoicing is in development.</span><span lang="es">Un TPV para restaurantes que diseño y desarrollo: plano de sala, comandas, pantallas de cocina y barra, carta QR y reservas online, en español, catalán e inglés. La facturación VERI*FACTU está en desarrollo.</span><span lang="ca">Un TPV per a restaurants que dissenyo i desenvolupo: plànol de sala, comandes, pantalles de cuina i barra, carta QR i reserves en línia, en castellà, català i anglès. La facturació VERI*FACTU està en desenvolupament.</span></span></p>
+          <ul class="card-chips"><li>JavaScript</li><li>MongoDB</li><li>Self-hosted</li></ul>
+          <div class="card-actions"><a class="card-btn" href="https://arkha.eu" target="_blank" rel="noopener"><span data-i18n><span lang="en">Visit site</span><span lang="es">Ver sitio</span><span lang="ca">Veure el web</span></span> <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17L17 7M9 7H17V15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="card-host">arkha.eu</span></div>
+        </li>
+        <li class="card reveal">
+          <span class="card-num" aria-hidden="true">04</span>
+          <h3><a href="https://patipizza.es" target="_blank" rel="noopener">Pati Pizza</a></h3>
+          <p class="card-tagline"><span data-i18n><span lang="en">Pizzeria · Web menus</span><span lang="es">Pizzería · Cartas web</span><span lang="ca">Pizzeria · Cartes web</span></span></p>
+          <p class="card-desc"><span data-i18n><span lang="en">A web to display the different menus of a pizzeria.</span><span lang="es">Una web para mostrar las diferentes cartas de una pizzería.</span><span lang="ca">Un web per mostrar les diferents cartes d’una pizzeria.</span></span></p>
+          <ul class="card-chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="card-actions"><a class="card-btn" href="https://patipizza.es" target="_blank" rel="noopener"><span data-i18n><span lang="en">Visit site</span><span lang="es">Ver sitio</span><span lang="ca">Veure el web</span></span> <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17L17 7M9 7H17V15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="card-host">patipizza.es</span></div>
+        </li>
+        <li class="card reveal">
+          <span class="card-num" aria-hidden="true">05</span>
+          <h3><a href="https://markjustfront.github.io/ayllon-works/" target="_blank" rel="noopener">Ayllon Works</a></h3>
+          <p class="card-tagline"><span data-i18n><span lang="en">My brand · 3D design and engineering</span><span lang="es">Mi marca · Diseño 3D e ingeniería</span><span lang="ca">La meva marca · Disseny 3D i enginyeria</span></span></p>
+          <p class="card-desc"><span data-i18n><span lang="en">My own brand for 3D design and engineering, web design and software. Its coming-soon site is trilingual, self-contained and accessible.</span><span lang="es">Mi propia marca de diseño 3D e ingeniería, diseño web y software. Su web «próximamente» es trilingüe, autónoma y accesible.</span><span lang="ca">La meva pròpia marca de disseny 3D i enginyeria, disseny web i programari. El seu web «properament» és trilingüe, autònom i accessible.</span></span></p>
+          <ul class="card-chips"><li>3D</li><li>Web design</li><li>Brand</li></ul>
+          <div class="card-actions"><a class="card-btn" href="https://markjustfront.github.io/ayllon-works/" target="_blank" rel="noopener"><span data-i18n><span lang="en">Visit site</span><span lang="es">Ver sitio</span><span lang="ca">Veure el web</span></span> <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17L17 7M9 7H17V15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="card-host">markjustfront.github.io/ayllon-works</span></div>
+        </li>
+        <li class="card reveal">
+          <span class="card-num" aria-hidden="true">06</span>
+          <h3><a href="https://markjustfront.github.io/qr-generator-v2/" target="_blank" rel="noopener">QR Generator V2</a></h3>
+          <p class="card-tagline"><span data-i18n><span lang="en">Free web tool</span><span lang="es">Herramienta web gratuita</span><span lang="ca">Eina web gratuïta</span></span></p>
+          <p class="card-desc"><span data-i18n><span lang="en">A free web tool to create QR codes, so nobody has to pay for one online.</span><span lang="es">Una herramienta web gratuita para crear códigos QR, para no tener que pagar por ellos en línea.</span><span lang="ca">Una eina web gratuïta per crear codis QR, per no haver de pagar-ne en línia.</span></span></p>
+          <ul class="card-chips"><li>HTML</li><li>JavaScript</li></ul>
+          <div class="card-actions"><a class="card-btn" href="https://markjustfront.github.io/qr-generator-v2/" target="_blank" rel="noopener"><span data-i18n><span lang="en">Visit site</span><span lang="es">Ver sitio</span><span lang="ca">Veure el web</span></span> <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17L17 7M9 7H17V15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="card-host">markjustfront.github.io</span></div>
+        </li>
+        <li class="card reveal">
+          <span class="card-num" aria-hidden="true">07</span>
+          <h3><a href="https://markjustfront.github.io/DMDPSS/" target="_blank" rel="noopener">DMDPSS</a></h3>
+          <p class="card-tagline"><span data-i18n><span lang="en">Data Matrix Driven Personal Storage System</span><span lang="es">Data Matrix Driven Personal Storage System</span><span lang="ca">Data Matrix Driven Personal Storage System</span></span></p>
+          <p class="card-desc"><span data-i18n><span lang="en">An installable web app that gives objects, boxes and locations permanent IDs, so you can scan a label and know where things are.</span><span lang="es">Una aplicación web instalable que da identificadores permanentes a objetos, cajas y ubicaciones, para escanear una etiqueta y saber dónde está cada cosa.</span><span lang="ca">Una aplicació web instal·lable que dona identificadors permanents a objectes, caixes i ubicacions, per escanejar una etiqueta i saber on és cada cosa.</span></span></p>
+          <ul class="card-chips"><li>HTML</li><li>JavaScript</li><li>PWA</li></ul>
+          <div class="card-actions"><a class="card-btn" href="https://markjustfront.github.io/DMDPSS/" target="_blank" rel="noopener"><span data-i18n><span lang="en">Visit site</span><span lang="es">Ver sitio</span><span lang="ca">Veure el web</span></span> <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17L17 7M9 7H17V15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="card-host">markjustfront.github.io</span></div>
+        </li>
+        <li class="card reveal">
+          <span class="card-num" aria-hidden="true">08</span>
+          <h3><a href="https://github.com/markjustfront/Dance_Dimension" target="_blank" rel="noopener">Dance Dimension</a></h3>
+          <p class="card-tagline"><span data-i18n><span lang="en">Rhythm-game project</span><span lang="es">Proyecto de juego de ritmo</span><span lang="ca">Projecte de joc de ritme</span></span></p>
+          <p class="card-desc"><span data-i18n><span lang="en">My take on Dance Dance Revolution / StepMania, built as a web project in PHP.</span><span lang="es">Mi versión de Dance Dance Revolution / StepMania, desarrollada como proyecto web en PHP.</span><span lang="ca">La meva versió de Dance Dance Revolution / StepMania, desenvolupada com a projecte web en PHP.</span></span></p>
+          <ul class="card-chips"><li>PHP</li><li>Web</li></ul>
+          <div class="card-actions"><a class="card-btn" href="https://github.com/markjustfront/Dance_Dimension" target="_blank" rel="noopener"><span data-i18n><span lang="en">View source</span><span lang="es">Ver código</span><span lang="ca">Veure el codi</span></span> <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17L17 7M9 7H17V15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="card-host">github.com/markjustfront</span></div>
+        </li>
+        </ol>
+      </section>
+
+      <section class="section section-wide" id="skills" aria-labelledby="h-skills">
+        <h2 id="h-skills"><span data-i18n><span lang="en">Skills</span><span lang="es">Competencias</span><span lang="ca">Competències</span></span></h2>
+        <div class="skills">
+        <div class="skill-group reveal">
+          <h3><span data-i18n><span lang="en">Web development</span><span lang="es">Desarrollo web</span><span lang="ca">Desenvolupament web</span></span></h3>
+          <ul class="card-chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>Java</li><li>MongoDB</li><li>WordPress</li><li><span data-i18n><span lang="en">Responsive and accessible design</span><span lang="es">Diseño adaptable y accesible</span><span lang="ca">Disseny adaptable i accessible</span></span></li><li><span data-i18n><span lang="en">Multilingual sites (EN/ES/CA)</span><span lang="es">Sitios multilingües (EN/ES/CA)</span><span lang="ca">Llocs multilingües (EN/ES/CA)</span></span></li></ul>
         </div>
-    </section>
+        <div class="skill-group reveal">
+          <h3><span data-i18n><span lang="en">Tools and self-hosting</span><span lang="es">Herramientas y autoalojamiento</span><span lang="ca">Eines i autoallotjament</span></span></h3>
+          <ul class="card-chips"><li>Git · GitHub</li><li>GitHub Pages</li><li>Linux · SSH · systemd</li><li><span data-i18n><span lang="en">Synology NAS and web hosting</span><span lang="es">NAS Synology y alojamiento web</span><span lang="ca">NAS Synology i allotjament web</span></span></li><li>Home Assistant</li><li><span data-i18n><span lang="en">Automated backups</span><span lang="es">Copias de seguridad automáticas</span><span lang="ca">Còpies de seguretat automàtiques</span></span></li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3><span data-i18n><span lang="en">IT and support</span><span lang="es">Informática y soporte</span><span lang="ca">Informàtica i suport</span></span></h3>
+          <ul class="card-chips"><li><span data-i18n><span lang="en">Technical support</span><span lang="es">Soporte técnico</span><span lang="ca">Suport tècnic</span></span></li><li><span data-i18n><span lang="en">ERP client onboarding</span><span lang="es">Incorporación de clientes a un ERP</span><span lang="ca">Incorporació de clients a un ERP</span></span></li><li><span data-i18n><span lang="en">Support tickets and RMA</span><span lang="es">Tickets de soporte y RMA</span><span lang="ca">Tiquets de suport i RMA</span></span></li><li><span data-i18n><span lang="en">PC assembly and repair</span><span lang="es">Montaje y reparación de equipos</span><span lang="ca">Muntatge i reparació d’equips</span></span></li><li><span data-i18n><span lang="en">Networking</span><span lang="es">Redes</span><span lang="ca">Xarxes</span></span></li><li><span data-i18n><span lang="en">System diagnostics</span><span lang="es">Diagnóstico de sistemas</span><span lang="ca">Diagnosi de sistemes</span></span></li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3><span data-i18n><span lang="en">Languages</span><span lang="es">Idiomas</span><span lang="ca">Idiomes</span></span></h3>
+          <ul class="card-chips"><li><span data-i18n><span lang="en">English</span><span lang="es">Inglés</span><span lang="ca">Anglès</span></span></li><li><span data-i18n><span lang="en">Spanish</span><span lang="es">Español</span><span lang="ca">Castellà</span></span></li><li><span data-i18n><span lang="en">Catalan</span><span lang="es">Catalán</span><span lang="ca">Català</span></span></li></ul>
+        </div>
+        </div>
+      </section>
+
+      <section class="section section-contact" id="contact" aria-labelledby="h-contact">
+        <h2 id="h-contact"><span data-i18n><span lang="en">Contact</span><span lang="es">Contacto</span><span lang="ca">Contacte</span></span></h2>
+        <p class="contact-text"><span data-i18n><span lang="en">The best way to reach me is through LinkedIn or GitHub.</span><span lang="es">La mejor manera de contactar conmigo es por LinkedIn o GitHub.</span><span lang="ca">La millor manera de contactar amb mi és per LinkedIn o GitHub.</span></span></p>
+        <p class="hero-links">
+          <a class="btn" href="https://www.linkedin.com/in/marcayllonjaime/" target="_blank" rel="noopener" aria-label="Marc on LinkedIn" data-aria-en="Marc on LinkedIn" data-aria-es="Marc en LinkedIn" data-aria-ca="Marc a LinkedIn"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 10.4V16.4M8 7.7V7.8M11.5 16.4V10.4M11.5 12.8C11.5 11.3 12.6 10.3 13.9 10.3C15.3 10.3 16.1 11.2 16.1 12.9V16.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>LinkedIn</span></a>
+          <a class="btn" href="https://github.com/markjustfront" target="_blank" rel="noopener" aria-label="Marc on GitHub" data-aria-en="Marc on GitHub" data-aria-es="Marc en GitHub" data-aria-ca="Marc a GitHub"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub</span></a>
+        </p>
+        <!-- Contact e-mail intentionally not published yet. Add a mailto: link here once Marc chooses an address. -->
+      </section>
+    </main>
 
     <footer>
-        <div class="container">
-            <p class="fade-in">© 2025 Marc Ayllón Jaime. All rights reserved.</p>
-        </div>
+      <span>© 2026 Marc Ayllón Jaime</span>
+      <a class="footer-dev" href="https://markjustfront.github.io/ayllon-works/" target="_blank" rel="noopener">markjustfront · AYLLON WORKS</a>
     </footer>
 
-    <script>
-        fetch('https://api.github.com/users/markjustfront/repos')
-            .then(response => response.json())
-            .then(data => {
-                const projectGrid = document.querySelector('.project-grid');
-                projectGrid.innerHTML = '';
-                data.slice(0, 3).forEach(repo => {
-                    const card = `
-                        <div class="project-card fade-in">
-                            <h3>${repo.name}</h3>
-                            <p>${repo.description || 'No description available'}</p>
-                            <a href="${repo.html_url}" target="_blank" class="project-link">View on GitHub</a>
-                        </div>`;
-                    projectGrid.innerHTML += card;
-                });
-            });
-    </script>
-</body>
+    <script src="main.js" defer></script>
+  </body>
 </html>
